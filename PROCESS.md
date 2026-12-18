@@ -6,6 +6,7 @@
 - Storage: Unity Catalog managed volume
 - Raw data location: /Volumes/workspace/bls_quest/raw/
 - Planned data sources: BLS PR files and population API JSON
+- Manifest-based incremental ingestion, dynamic file listing, User-Agent for BLS policy.
 
 ## Trade-offs
 - Selected managed volumes for simpler storage management.
